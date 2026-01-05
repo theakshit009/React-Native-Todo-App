@@ -1,50 +1,56 @@
-# Welcome to your Expo app 👋
+# ✅ React Native Todo App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A modern **Todo application** built using **React Native**, **Expo**, and **Convex DB** with real-time updates, dark/light theme support, and a clean UI.
 
-## Get started
+This app allows users to create, update, and manage todos seamlessly with a cloud-backed database.
 
-1. Install dependencies
+## 📸 Screenshots
 
-   ```bash
-   npm install
-   ```
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/c3ab4698-790e-4b52-9b48-1834591f9047" width="250" />
+      <br />
+      <b>Ligh</b>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/063dd6c4-3168-4592-af4e-9edf98fec551" width="250" />
+      <br />
+      <b>Dark</b>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/aae98b76-b658-49db-965a-2222cef08cfc" width="250" />
+      <br />
+      <b>Home</b>
+    </td>
+  </tr>
+</table>
 
-2. Start the app
 
-   ```bash
-   npx expo start
-   ```
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 🚀 Features
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- 📱 Built with **React Native & Expo**
+- ☁️ **Convex Database** for real-time data sync
+- 🌙 Light & Dark theme support
+- ➕ Add new todos
+- ✅ Toggle todo completion
+- 🎨 Gradient-based modern UI
+- ⚡ Fast & responsive performance
+- 🔐 Secure backend mutations
 
-## Get a fresh project
+---
 
-When you're ready, run:
+## 🛠 Tech Stack
 
-```bash
-npm run reset-project
-```
+- **Frontend:** React Native, Expo, Expo Router
+- **Backend:** Convex DB
+- **State Management:** React Hooks + Context API
+- **Styling:** StyleSheet + Linear Gradients
+- **Icons:** Ionicons
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
